@@ -2,6 +2,7 @@
 
 An end-to-end machine learning regression project that predicts flight ticket fares based on **10,682 flight records** (after dropping 1 null row) across Indian airlines, routes, journey dates, departure/arrival times, durations, and number of stops.
 
+
 ## Key Highlights
 - **Dataset:** 10,683 raw rows × 11 columns (`10,682` cleaned rows, `30` features after encoding)
 - **Feature Engineering:**
