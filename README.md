@@ -14,6 +14,7 @@ An end-to-end machine learning regression project that predicts flight ticket fa
   - Dropped redundant/uninformative columns (`Route`, `Additional_Info`)
 - **Includes:** Reusable `predict_flight_price(...)` function for unseen flight inputs
 
+
 ## Model Benchmark Results
 
 | Model | R² Score | MAE (₹) | RMSE (₹) |
